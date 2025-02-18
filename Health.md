@@ -21,7 +21,7 @@ Tracks the health of an entity.
 
 |type|name      |default       |
 |----|----------|--------------|
-|int |[current](Health#current)|`DEFAULT_MAX`|
+|int |[current](#current)|`DEFAULT_MAX`|
 |int |[max](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-max--max_default)|`DEFAULT_MAX` |
 |Node|[entity](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#node-entity--get_parent)|`get_parent()`|
 |bool|damageable|`true`        |
