@@ -177,7 +177,7 @@ not_revivable(entity: `Node`)
 ```gdscript
 @export var entity: Node = get_parent()
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;The `Node` this component is associated with. All signals will pass this entity so listeners will know which entity's health was affected.current: int = MAX_DEFAULT
+&nbsp;&nbsp;&nbsp;&nbsp;The `Node` this component is associated with. All signals will pass this entity so listeners will know which entity's health was affected. If this health component isn't a direct child of the entity it is associated with this variable can be set to any desired Node.
 
 ### damageable
 ```gdscript
