@@ -19,14 +19,15 @@ Tracks the health of an entity.
 
 ## Properties
 
-|type|name      |default      |
-|----|----------|-------------|
-|int |current   |`DEFAULT_MAX`|
-|int |max       |`DEFAULT_MAX`|
-|bool|damageable|`true`       |
-|bool|healable  |`true`       |
-|bool|killable  |`true`       |
-|bool|revivable |`true`       |
+|type|name      |default       |
+|----|----------|--------------|
+|int |current   |`DEFAULT_MAX` |
+|int |max       |`DEFAULT_MAX` |
+|Node|entity    |`get_parent()`|
+|bool|damageable|`true`        |
+|bool|healable  |`true`        |
+|bool|killable  |`true`        |
+|bool|revivable |`true`        |
 
 
 ## Methods
