@@ -1,3 +1,5 @@
+ extends [Node](https://docs.godotengine.org/en/latest/classes/class_node.html)
+
 Tracks the health of an entity.
 
 ## Description
