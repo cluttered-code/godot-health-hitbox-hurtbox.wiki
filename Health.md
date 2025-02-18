@@ -2,27 +2,32 @@ inherits: [Node](https://docs.godotengine.org/en/latest/classes/class_node.html)
 
 Tracks the health of an entity.
 
+
 ## Description
 
 Tracks the health of an entity.
 
+
 ## Tutorials
+
 
 ## Constants
 |type|name       |value|
 |----|-----------|-----|
 |int |DEFAULT_MAX|100  |
 
+
 ## Properties
 
-|type|name      |default           |
-|----|----------|------------------|
-|int |current   |`DEFAULT_MAX: 100`|
-|int |max       |`DEFAULT_MAX: 100`|
-|bool|damageable|`true`            |
-|bool|healable  |`true`            |
-|bool|killable  |`true`            |
-|bool|revivable |`true`            |
+|type|name      |default      |
+|----|----------|-------------|
+|int |current   |`DEFAULT_MAX`|
+|int |max       |`DEFAULT_MAX`|
+|bool|damageable|`true`       |
+|bool|healable  |`true`       |
+|bool|killable  |`true`       |
+|bool|revivable |`true`       |
+
 
 ## Methods
 
@@ -37,13 +42,20 @@ Tracks the health of an entity.
 |bool       |is_alive()        |
 |bool       |is_full()         |
 
+
 ## Signals
 
-#### damaged(entity: `Node`, amount: `int`, applied: `int`)
+### damaged(entity: `Node`, amount: `int`, applied: `int`)
 
+### died(entity: `Node`)
+
+### healed(entity: `Node`, amount: `int`, applied: `int`)
+
+### revived(entity: `Node`)
 
 
 ## Enumerations
+
 
 ### enum Action
 * #### Action DAMAGE = 0
@@ -51,6 +63,8 @@ Tracks the health of an entity.
 * #### Action HEAL = 1
   * This action will apply healing and increase `current` health.
 
+
 ## Property Descriptions
+
 
 ## Method Descriptions
