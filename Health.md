@@ -7,7 +7,11 @@ Tracks the health of an entity.
 
 ## Description
 
-Tracks the health of an entity.
+Tracks the health of an [entity](#entity) and emits various signals when changes to [current](#current) occur through [damage()](#damage) or [heal()](#heal) function calls.
+
+Add this component as a direct child of an [entity](#entity) or by setting the exported variable. The [entity](#entity) will be sent with each signal to associate an [entity](#entity) with the health component that was affected.
+
+The component can be used standalone or paired with a [HurtBox2D](HurtBox2D)/[HurtBox3D](HurtBox3D) to automatically invoke [damage()](#damage) and [heal()](#heal) when collisions are detected by [HitBox2D](HitBox2D)/[HitBox3D](HitBox3D) or [HitScan2D](HitScan2D)/[HitScan3D](HitScan3D) components.
 
 
 ## Tutorials
