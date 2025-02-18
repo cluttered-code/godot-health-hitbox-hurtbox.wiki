@@ -159,14 +159,20 @@ not_revivable(entity: `Node`)
 
 ## Property Descriptions
 
-### `int` current = MAX_DEFAULT
+### current
+```gdscript
+@export var current: int = DEFAULT_MAX
+```
 &nbsp;&nbsp;&nbsp;&nbsp;The current amount of health. Value is clamped in setter between [0, [max](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-max--max_default)]
 
-### `int` max = MAX_DEFAULT
+### max
+```gdscript
+@export var max: int = MAX_DEFAULT
+```
 &nbsp;&nbsp;&nbsp;&nbsp;The maximum amount of health. Value cannot be less than 1, setter will update [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) to remain in the bound of a new max.
 
 ### `Node` entity = `get_parent()`
-&nbsp;&nbsp;&nbsp;&nbsp;The `Node` this component is associated with. All signals will pass this entity so listeners will know which entity's health was affected.
+&nbsp;&nbsp;&nbsp;&nbsp;The `Node` this component is associated with. All signals will pass this entity so listeners will know which entity's health was affected.current: int = MAX_DEFAULT
 
 
 ## Method Descriptions
