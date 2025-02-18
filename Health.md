@@ -53,6 +53,22 @@ Tracks the health of an entity.
 
 ### revived(entity: `Node`)
 
+### first_hit(entity: `Node`)
+
+### not_damageable(entity: `Node`)
+
+### already_dead(entity: `Node`)
+
+### not_killable(entity: `Node`)
+
+### not_healable(entity: `Node`)
+
+### full(entity: `Node`)
+
+### already_full(entity: `Node`)
+
+### not_revivable(entity: `Node`)
+
 
 ## Enumerations
 
