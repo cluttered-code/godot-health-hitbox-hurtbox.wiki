@@ -31,16 +31,16 @@ Tracks the health of an entity.
 
 ## Methods
 
-|return type|function signature|
-|-----------|------------------|
-|void       |damage()          |
-|void       |heal()            |
-|float      |percent()         |
-|void       |kill()            |
-|void       |fill_health()     |
-|bool       |is_dead()         |
-|bool       |is_alive()        |
-|bool       |is_full()         |
+|return|signature    |
+|------|-------------|
+|void  |damage()     |
+|void  |heal()       |
+|float |percent()    |
+|void  |kill()       |
+|void  |fill_health()|
+|bool  |is_dead()    |
+|bool  |is_alive()   |
+|bool  |is_full()    |
 
 
 ## Signals
