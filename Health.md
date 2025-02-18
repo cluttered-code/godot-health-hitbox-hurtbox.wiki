@@ -36,9 +36,9 @@ Tracks the health of an entity.
 
 |return|signature    |
 |------|-------------|
-|void  |[damage()](#damage)|
-|void  |heal()       |
-|float |percent()    |
+|void  |[damage()](#damage)  |
+|void  |[heal()](#heal)      |
+|float |[percent()](#percent)|
 |void  |kill()       |
 |void  |fill_health()|
 |bool  |is_dead()    |
@@ -217,3 +217,9 @@ damage(amount: int) -> void
 heal(amount: int) -> void
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;This function will increment [current](#current) if applicable and emit signals that apply.
+
+### percent
+```gdscript
+percent() -> float
+```
+&nbsp;&nbsp;&nbsp;&nbsp;Returns the calculated percent [current](#current) divided by [max](#max). Perfect for updating progress bars.
