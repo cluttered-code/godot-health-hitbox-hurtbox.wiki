@@ -36,7 +36,7 @@ Tracks the health of an entity.
 
 |return|signature    |
 |------|-------------|
-|void  |damage()     |
+|void  |[damage()](#damage)|
 |void  |heal()       |
 |float |percent()    |
 |void  |kill()       |
