@@ -210,10 +210,10 @@ not_revivable(entity: `Node`)
 ```gdscript
 damage(amount: int) -> void
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;This function will decrement [current](#current] if applicable and emit signals that apply.
+&nbsp;&nbsp;&nbsp;&nbsp;This function will decrement [current](#current) if applicable and emit signals that apply.
 
 ### heal
 ```gdscript
 heal(amount: int) -> void
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;This function will increment [current](#current] if applicable and emit signals that apply.
+&nbsp;&nbsp;&nbsp;&nbsp;This function will increment [current](#current) if applicable and emit signals that apply.
