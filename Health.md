@@ -54,7 +54,7 @@ damaged(entity: Node, amount: int, applied: int)
 
 * **entity** is the Node in the property.
 * **amount** is the amount specified when `damage()` is called.
-* **applied** is the amount `current` was actually reduced by. Only different when `amount` would have made [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) negative.
+* **applied** is the amount [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) was actually reduced by. Only different when `amount` would have made [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) negative.
 
 ### died
 ```gdscript
@@ -72,7 +72,7 @@ healed(entity: `Node`, amount: `int`, applied: `int`)
 
 * **entity** is the Node in the property.
 * **amount** is the amount specified when `heal()` is called.
-* **applied** is the amount `current` was actually increased by. Only different when `amount` would have made [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) greater than [max](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-max--max_default).
+* **applied** is the amount [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) was actually increased by. Only different when `amount` would have made [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) greater than [max](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-max--max_default).
 
 ### revived
 ```gdscript
