@@ -8,6 +8,9 @@ Tracks the health of an entity.
 
 ## Tutorials
 
-## Properties
+## Constants
+|type|name|value|
+|---|---|---|
+|int|DEFAULT_MAX|100
 
 ## Methods
