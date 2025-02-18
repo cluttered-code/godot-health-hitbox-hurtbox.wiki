@@ -205,3 +205,8 @@ not_revivable(entity: `Node`)
 
 
 ## Method Descriptions
+
+### damage
+```gdscript
+damage(amount: int) -> void
+```
