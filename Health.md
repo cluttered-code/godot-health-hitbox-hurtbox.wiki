@@ -22,7 +22,7 @@ Tracks the health of an entity.
 |type|name      |default       |
 |----|----------|--------------|
 |int |[current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default)|`DEFAULT_MAX`|
-|int |max       |`DEFAULT_MAX` |
+|int |[max](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-max--max_default)|`DEFAULT_MAX` |
 |Node|entity    |`get_parent()`|
 |bool|damageable|`true`        |
 |bool|healable  |`true`        |
@@ -50,17 +50,17 @@ Tracks the health of an entity.
 ```gdscript
 damaged(entity: Node, amount: int, applied: int)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;**Emitted after damage is applied to `current` health.**
+&nbsp;&nbsp;&nbsp;&nbsp;Emitted after damage is applied to [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) health.
 
 * **entity** is the Node in the property.
 * **amount** is the amount specified when `damage()` is called.
-* **applied** is the amount `current` was actually reduced by. Only different when `amount` would have made `current` negative.
+* **applied** is the amount `current` was actually reduced by. Only different when `amount` would have made [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) negative.
 
 ### died
 ```gdscript
 died(entity: Node)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Emitted after damage is applied to `current` health and death has occured.
+&nbsp;&nbsp;&nbsp;&nbsp;Emitted after damage is applied to [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) health and death has occured.
 
 * **entity** is the Node in the property.
 
@@ -68,17 +68,17 @@ died(entity: Node)
 ```gdscript
 healed(entity: `Node`, amount: `int`, applied: `int`)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Emitted after healing is applied to `current` health.
+&nbsp;&nbsp;&nbsp;&nbsp;Emitted after healing is applied to [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) health.
 
 * **entity** is the Node in the property.
 * **amount** is the amount specified when `heal()` is called.
-* **applied** is the amount `current` was actually increased by. Only different when `amount` would have made `current` greater than `max`.
+* **applied** is the amount `current` was actually increased by. Only different when `amount` would have made [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) greater than [max](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-max--max_default).
 
 ### revived
 ```gdscript
 revived(entity: `Node`)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Emitted after healing is applied to `current` health when entity was previously dead.
+&nbsp;&nbsp;&nbsp;&nbsp;Emitted after healing is applied to [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) health when entity was previously dead.
 
 * **entity** is the Node in the property.
 
@@ -152,15 +152,15 @@ not_revivable(entity: `Node`)
 
 ### enum Action
 * #### Action DAMAGE = 0
-  This action will apply damage and reduce `current` health.
+  This action will apply damage and reduce [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) health.
 * #### Action HEAL = 1
-  This action will apply healing and increase `current` health.
+  This action will apply healing and increase [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) health.
 
 
 ## Property Descriptions
 
 ### `int` current = MAX_DEFAULT
-&nbsp;&nbsp;&nbsp;&nbsp;The current amount of health. Value is clamped in setter between [0, max]
+&nbsp;&nbsp;&nbsp;&nbsp;The current amount of health. Value is clamped in setter between [0, [max](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-max--max_default)]
 
 ### `int` max = MAX_DEFAULT
 &nbsp;&nbsp;&nbsp;&nbsp;The maximum amount of health. Value cannot be less than 1, setter will update [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) to remain in the bound of a new max.
