@@ -41,9 +41,9 @@ Tracks the health of an entity.
 |float |[percent()](#percent)        |
 |void  |[kill()](#kill)              |
 |void  |[fill_health()](#fill_health)|
-|bool  |is_dead()    |
-|bool  |is_alive()   |
-|bool  |is_full()    |
+|bool  |[is_dead()](#is_dead)        |
+|bool  |[is_alive()](#is_alive)      |
+|bool  |[is_full()](#is_full)        |
 
 
 ## Signals
@@ -210,13 +210,13 @@ not_revivable(entity: `Node`)
 ```gdscript
 damage(amount: int) -> void
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;This function will decrement [current](#current) if applicable and emit signals that apply.
+&nbsp;&nbsp;&nbsp;&nbsp;Decrement [current](#current) if applicable and emit signals that apply.
 
 ### heal
 ```gdscript
 heal(amount: int) -> void
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;This function will increment [current](#current) if applicable and emit signals that apply.
+&nbsp;&nbsp;&nbsp;&nbsp;Increment [current](#current) if applicable and emit signals that apply.
 
 ### percent
 ```gdscript
@@ -228,10 +228,28 @@ percent() -> float
 ```gdscript
 kill() -> void
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;This function will decrement [current](#current) to 0 if and emit signals that apply.
+&nbsp;&nbsp;&nbsp;&nbsp;Decrement [current](#current) to 0 if and emit signals that apply.
 
 ### fill_health
 ```gdscript
 fill_health() -> void
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;This function will increment [current](#current) to [max](#max) and emit signals that apply.
+&nbsp;&nbsp;&nbsp;&nbsp;Increment [current](#current) to [max](#max) and emit signals that apply.
+
+### is_dead
+```gdscript
+is_dead() -> bool
+```
+&nbsp;&nbsp;&nbsp;&nbsp;Returns `true` when [current](#current) is 0 and [killable](#killable) is `true`.
+
+### is_alive
+```gdscript
+is_alive() -> bool
+```
+&nbsp;&nbsp;&nbsp;&nbsp;Returns `true` when [is_dead()](#is_dead) is `false`.
+
+### is_full
+```gdscript
+is_full() -> bool
+```
+&nbsp;&nbsp;&nbsp;&nbsp;Returns `true` when [current](#current) equals [max](#max).
