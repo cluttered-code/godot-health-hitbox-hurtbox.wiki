@@ -19,15 +19,15 @@ Tracks the health of an entity.
 
 ## Properties
 
-|type|name      |default       |
-|----|----------|--------------|
-|int |[current](#current)|`DEFAULT_MAX`|
-|int |[max](#max)|`DEFAULT_MAX` |
-|Node|[entity](#entity)|`get_parent()`|
-|bool|damageable|`true`        |
-|bool|healable  |`true`        |
-|bool|killable  |`true`        |
-|bool|revivable |`true`        |
+|type|name                     |default       |
+|----|-------------------------|--------------|
+|int |[current](#current)      |`DEFAULT_MAX` |
+|int |[max](#max)              |`DEFAULT_MAX` |
+|Node|[entity](#entity)        |`get_parent()`|
+|bool|[damageable](#damageable)|`true`        |
+|bool|[healable](#healable)    |`true`        |
+|bool|[killable](#killable)    |`true`        |
+|bool|[revivable](#revivable)  |`true`        |
 
 
 ## Methods
@@ -118,7 +118,7 @@ full(entity: `Node`)
 ```gdscript
 not_damageable(entity: `Node`)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to damage to an entity and `damageable` is set to `false`.
+&nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to damage to an entity and [damageable](#damageable) is set to `false`.
 
 * **entity** is the Node in the [entity](#entity) property.
 
@@ -126,7 +126,7 @@ not_damageable(entity: `Node`)
 ```gdscript
 not_healable(entity: `Node`)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to heal an entity and `healable` is set to `false`. 
+&nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to heal an entity and [healable](#healable) is set to `false`. 
 
 * **entity** is the Node in the [entity](#entity) property.
 
@@ -134,7 +134,7 @@ not_healable(entity: `Node`)
 ```gdscript
 not_killable(entity: `Node`)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to damage an entity that would kill them and `killable` is set to `false`.
+&nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to damage an entity that would kill them and [killable](#killable) is set to `false`.
 
 * **entity** is the Node in the [entity](#entity) property.
 
@@ -142,7 +142,7 @@ not_killable(entity: `Node`)
 ```gdscript
 not_revivable(entity: `Node`)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to heal and entity that is dead and `revivable` is set to `false`.
+&nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to heal and entity that is dead and [revivable](#revivable) is set to `false`.
 
 * **entity** is the Node in the [entity](#entity) property.
 
