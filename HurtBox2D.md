@@ -2,7 +2,7 @@
 
 inherits: <a href="https://docs.godotengine.org/en/latest/classes/class_area2d.html" target="_blank" rel="noopener noreferrer">Area2D</a>
 
-Tracks the health of an entity.
+Enables collision detection and acts as a passthrough for a [Health](Health) component.
 
 
 ## Description
