@@ -11,19 +11,21 @@ Enables collision detection and acts as a passthrough for a [Health](Health) com
 ## Tutorials
 
 
-## Constants
-
-
 ## Properties
+
+|type            |name                                   |default|
+|----------------|---------------------------------------|-------|
+|[Health](Health)|[health](#health)                      |`null` |
+|float           |[damage_multiplier](#damage_multiplier)|`1.0`  |
+|float           |[heal_multiplier](#heal_multiplier)    |`1.0`  |
 
 
 ## Methods
 
-
-## Signals
-
-
-## Enumerations
+|return|function           |
+|------|-------------------|
+|void  |[damage()](#damage)|
+|void  |[heal()](#heal)    |
 
 
 ## Property Descriptions
