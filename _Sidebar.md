@@ -2,10 +2,10 @@
 * Components
   * [Health](Health)
   * 2D
-    * [HurtBox2D](HurtBox2D)
     * [HitBox2D](HitBox2D)
     * [HitScan2D](HitScan2D)
+    * [HurtBox2D](HurtBox2D)
   * 3D
-    * [HurtBox3D](HurtBox3D)
     * [HitBox3D](HitBox3D)
     * [HitScan3D](HitScan3D)
+    * [HurtBox3D](HurtBox3D)
