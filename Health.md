@@ -162,5 +162,8 @@ not_revivable(entity: `Node`)
 ### `int` current = MAX_DEFAULT
 &nbsp;&nbsp;&nbsp;&nbsp;The current amount of health. Value is clamped in setter between [0, max]
 
+### `int` max = MAX_DEFAULT
+&nbsp;&nbsp;&nbsp;&nbsp;The maximum amount of health. Value cannot be less than 1, setter will update [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) to remain in the bound of a new max.
+
 
 ## Method Descriptions
