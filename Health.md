@@ -173,9 +173,33 @@ not_revivable(entity: `Node`)
 
 ### entity
 ```gdscript
-@xport var entity: Node = get_parent()
+@export var entity: Node = get_parent()
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;The `Node` this component is associated with. All signals will pass this entity so listeners will know which entity's health was affected.current: int = MAX_DEFAULT
+
+### damageable
+```gdscript
+@export var damageable: bool = true
+```
+&nbsp;&nbsp;&nbsp;&nbsp;Damage can be applied when this is `true`.
+
+### healable
+```gdscript
+@export var healable: bool = true
+```
+&nbsp;&nbsp;&nbsp;&nbsp;Healing can be applied when this is `true`.
+
+### killable
+```gdscript
+@export var killable: bool = true
+```
+&nbsp;&nbsp;&nbsp;&nbsp;[entity](#entity) can be killed when this is `true`.
+
+### revivable
+```gdscript
+@export var revivable: bool = true
+```
+&nbsp;&nbsp;&nbsp;&nbsp;[entity](#entity) can be revived when this is `true`.
 
 
 ## Method Descriptions
