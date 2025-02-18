@@ -46,29 +46,105 @@ Tracks the health of an entity.
 
 ## Signals
 
-### damaged(entity: `Node`, amount: `int`, applied: `int`)
+### damaged
+```gdscript
+damaged(entity: Node, amount: int, applied: int)
+```
+&nbsp;&nbsp;&nbsp;&nbsp;**Emitted after damage is applied to `current` health.**
 
-### died(entity: `Node`)
+* **entity** is the Node in the property.
+* **amount** is the amount specified when `damage()` is called.
+* **applied** is the amount `current` was actually reduced by. Only different when `amount` would have made `current` negative.
 
-### healed(entity: `Node`, amount: `int`, applied: `int`)
+### died
+```gdscript
+died(entity: Node)
+```
+&nbsp;&nbsp;&nbsp;&nbsp;Emitted after damage is applied to `current` health and death has occured.
 
-### revived(entity: `Node`)
+* **entity** is the Node in the property.
 
-### first_hit(entity: `Node`)
+### healed
+```gdscript
+healed(entity: `Node`, amount: `int`, applied: `int`)
+```
+&nbsp;&nbsp;&nbsp;&nbsp;Emitted after healing is applied to `current` health.
 
-### not_damageable(entity: `Node`)
+* **entity** is the Node in the property.
+* **amount** is the amount specified when `heal()` is called.
+* **applied** is the amount `current` was actually increased by. Only different when `amount` would have made `current` greater than `max`.
 
-### already_dead(entity: `Node`)
+### revived
+```gdscript
+revived(entity: `Node`)
+```
+&nbsp;&nbsp;&nbsp;&nbsp;Emitted after healing is applied to `current` health when entity was previously dead.
 
-### not_killable(entity: `Node`)
+* **entity** is the Node in the property.
 
-### not_healable(entity: `Node`)
+### already dead
+```gdscript
+already_dead(entity: `Node`)
+```
+&nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to damage an entity that is already dead.
 
-### full(entity: `Node`)
+* **entity** is the Node in the property.
 
-### already_full(entity: `Node`)
+### already full
+```gdscript
+already_full(entity: `Node`)
+```
+&nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to heal an entity that is already full.
 
-### not_revivable(entity: `Node`)
+* **entity** is the Node in the property.
+
+### first hit
+```gdscript
+first_hit(entity: `Node`)
+```
+&nbsp;&nbsp;&nbsp;&nbsp;Emitted when damage was applied to an entity that had full health.
+
+* **entity** is the Node in the property.
+
+### full
+```gdscript
+full(entity: `Node`)
+```
+&nbsp;&nbsp;&nbsp;&nbsp;Emitted when healing was applied to an entity that now has full health.
+
+* **entity** is the Node in the property.
+
+### not damageable
+```gdscript
+not_damageable(entity: `Node`)
+```
+&nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to damage to an entity and `damageable` is set to `false`.
+
+* **entity** is the Node in the property.
+
+### not healable
+```gdscript
+not_healable(entity: `Node`)
+```
+&nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to heal an entity and `healable` is set to `false`. 
+
+* **entity** is the Node in the property.
+
+### not killable
+```gdscript
+not_killable(entity: `Node`)
+```
+&nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to damage an entity that would kill them and `killable` is set to `false`.
+
+* **entity** is the Node in the property.
+
+### not revivable
+```gdscript
+not_revivable(entity: `Node`)
+```
+&nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to heal and entity that is dead and `revivable` is set to `false`.
+
+* **entity** is the Node in the property.
 
 
 ## Enumerations
@@ -76,9 +152,9 @@ Tracks the health of an entity.
 
 ### enum Action
 * #### Action DAMAGE = 0
-  * This action will apply damage and reduce `current` health.
+  This action will apply damage and reduce `current` health.
 * #### Action HEAL = 1
-  * This action will apply healing and increase `current` health.
+  This action will apply healing and increase `current` health.
 
 
 ## Property Descriptions
