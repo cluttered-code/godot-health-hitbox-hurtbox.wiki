@@ -1,4 +1,4 @@
- extends [Node](https://docs.godotengine.org/en/latest/classes/class_node.html)
+inherits: [Node](https://docs.godotengine.org/en/latest/classes/class_node.html)
 
 Tracks the health of an entity.
 
