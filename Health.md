@@ -21,7 +21,7 @@ Tracks the health of an entity.
 
 |type|name      |default       |
 |----|----------|--------------|
-|int |[current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default)|`DEFAULT_MAX`|
+|int |[current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#current)|`DEFAULT_MAX`|
 |int |[max](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-max--max_default)|`DEFAULT_MAX` |
 |Node|[entity](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#node-entity--get_parent)|`get_parent()`|
 |bool|damageable|`true`        |
@@ -50,11 +50,11 @@ Tracks the health of an entity.
 ```gdscript
 damaged(entity: Node, amount: int, applied: int)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Emitted after damage is applied to [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) health.
+&nbsp;&nbsp;&nbsp;&nbsp;Emitted after damage is applied to [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#current) health.
 
 * **entity** is the Node in the [entity](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#node-entity--get_parent) property.
 * **amount** is the amount specified when `damage()` is called.
-* **applied** is the amount [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) was actually reduced by. Only different when `amount` would have made [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) negative.
+* **applied** is the amount [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#current) was actually reduced by. Only different when `amount` would have made [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#current) negative.
 
 ### died
 ```gdscript
