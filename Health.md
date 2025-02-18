@@ -1,3 +1,5 @@
+![inspector](https://raw.githubusercontent.com/cluttered-code/godot-health-hitbox-hurtbox/refs/heads/main/images/health_inspector.png)
+
 inherits: [Node](https://docs.godotengine.org/en/latest/classes/class_node.html)
 
 Tracks the health of an entity.
