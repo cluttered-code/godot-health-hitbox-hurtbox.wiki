@@ -159,5 +159,8 @@ not_revivable(entity: `Node`)
 
 ## Property Descriptions
 
+### `int` current = MAX_DEFAULT
+&nbsp;&nbsp;&nbsp;&nbsp;The current amount of health. Value is clamped in setter between [0, max]
+
 
 ## Method Descriptions
