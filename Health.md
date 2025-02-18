@@ -165,5 +165,8 @@ not_revivable(entity: `Node`)
 ### `int` max = MAX_DEFAULT
 &nbsp;&nbsp;&nbsp;&nbsp;The maximum amount of health. Value cannot be less than 1, setter will update [current](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health#int-current--max_default) to remain in the bound of a new max.
 
+### `Node` entity = `get_parent()`
+&nbsp;&nbsp;&nbsp;&nbsp;The `Node` this component is associated with. All signals will pass this entity so listeners will know which entity's health was affected.
+
 
 ## Method Descriptions
