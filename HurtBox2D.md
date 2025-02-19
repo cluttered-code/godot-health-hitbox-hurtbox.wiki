@@ -30,5 +30,17 @@ Enables collision detection and acts as a passthrough for a [Health](Health) com
 
 ## Property Descriptions
 
+### health
+```gdscript
+@export var health: Health = null
+```
+&nbsp;&nbsp;&nbsp;&nbsp;`REQUIRED` The [Health](Health) component this component is detecting collisions for and relaying function calls to.
+
+### damage_multiplier
+```gdscript
+@export var damage_multiplier: float = 1.0
+```
+&nbsp;&nbsp;&nbsp;&nbsp;The multiplier to dampen or exagerate damage amount passed through this component. A HurtBox representing a head shot might have a value greater than 1; like `2.0`. A piece of armor might have a value less than 1; such as `0.8`. To reverse the affects of damage and apply healing set a negative value `-1.0`
+
 
 ## Method Descriptions
