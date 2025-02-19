@@ -40,7 +40,13 @@ Enables collision detection and acts as a passthrough for a [Health](Health) com
 ```gdscript
 @export var damage_multiplier: float = 1.0
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;The multiplier to dampen or exagerate damage amount passed through this component. A HurtBox representing a head shot might have a value greater than 1; like `2.0`. A piece of armor might have a value less than 1; such as `0.8`. To reverse the affects of damage and apply healing set a negative value `-1.0`
+&nbsp;&nbsp;&nbsp;&nbsp;The multiplier to dampen or exaggerate damage amount passed through this component. A HurtBox representing a head shot might have a value greater than 1; like `2.0`. A piece of armor might have a value less than 1; such as `0.8`. To reverse the affects of damage and apply healing set a negative value `-1.0`.
+
+### heal_multiplier
+```gdscript
+@export var heal_multiplier: float = 1.0
+```
+&nbsp;&nbsp;&nbsp;&nbsp;The multiplier to dampen or exaggerate heal amount passed through this component.
 
 
 ## Method Descriptions
