@@ -55,4 +55,10 @@ Enables collision detection and acts as a passthrough for a [Health](Health) com
 ```gdscript
 damage(amount: int) -> void
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Multipies the amount by [damage_multiplier](#damage_multiplier) and passed to [Health.damage()](Health#damage) or [Health.heal()](Health#heal) as needed.
+&nbsp;&nbsp;&nbsp;&nbsp;Multipies the specified amount by [damage_multiplier](#damage_multiplier) and passed to [Health.damage()](Health#damage) or [Health.heal()](Health#heal) as needed.
+
+### heal
+```gdscript
+heal(amount: int) -> void
+```
+&nbsp;&nbsp;&nbsp;&nbsp;Multipies the specified amount by [heal_multiplier](#heal_multiplier) and passed to [Health.heal()](Health#heal) or [Health.damage()](Health#damage) as needed.
