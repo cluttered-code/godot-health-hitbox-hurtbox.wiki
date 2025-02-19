@@ -26,6 +26,8 @@ Multiple HurtBox componentes can be associated with the same [Health](Health) co
 |[Health](Health)|[health](#health)                      |`null` |
 |float           |[damage_multiplier](#damage_multiplier)|`1.0`  |
 |float           |[heal_multiplier](#heal_multiplier)    |`1.0`  |
+|bool            |[heal_on_damage](#heal_on_damage)      |`false`|
+|bool            |[damage_on_heal](#damage_on_heal)      |`false`|
 
 
 ## Methods
@@ -55,6 +57,18 @@ Multiple HurtBox componentes can be associated with the same [Health](Health) co
 @export var heal_multiplier: float = 1.0
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;The multiplier to dampen or exaggerate heal amount passed through this component.
+
+### heal_on_damage
+```gdscript
+@export var heal_on_damage: bool = false
+```
+&nbsp;&nbsp;&nbsp;&nbsp;This will redirect damage to [Health.heal()](Health#heal) instead of [Health.damage()](Health#damage).
+
+### damage_on_heal
+```gdscript
+@export var damage_on_heal: bool = false
+```
+&nbsp;&nbsp;&nbsp;&nbsp;This will redirect healing to [Health.damage()](Health#damage) instead of [Health.heal()](Health#heal).
 
 
 ## Method Descriptions
