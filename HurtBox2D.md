@@ -7,6 +7,12 @@ Enables collision detection and acts as a passthrough for a [Health](Health) com
 
 ## Description
 
+This component will enable [HitBox2D](HitBox2D) and [HitScan2D](HitScan2D) components to detect collisions and automatically apply their `DAMAGE` or `HEAL` to the [Health](Health) component using the HurtBox as a passthrough.
+
+Multiple HurtBox componentes can be associated with the same [Health](Health) component to better fit a model or represent separate parts like arms and legs.
+
+[damage_multiplier](#damage_multiplier) and [heal_multiplier](#heal_multiplier) can be used to dampen or exaggerate the amount applied. Classic examples would be a headshot HurtBox with a [damage_multiplier](#damage_multiplier) of `2.0` or a piece of armor with a [damage_multiplier](#damage_multiplier) of `0.8`.
+
 
 ## Tutorials
 
