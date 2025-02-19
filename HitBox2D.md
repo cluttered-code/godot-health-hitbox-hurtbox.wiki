@@ -13,8 +13,17 @@ Tracks the health of an entity.
 
 ## Properties
 
+|type                               |name             |default |
+|-----------------------------------|-----------------|--------|
+|[Health.Action](Health#enum-action)|action           |`DAMAGE`|
+|int                                |amount           |`1`     |
+|bool                               |ignore_collisions|`false` |
+
 
 ## Methods
+
+
+## Signals
 
 
 ## Property Descriptions
