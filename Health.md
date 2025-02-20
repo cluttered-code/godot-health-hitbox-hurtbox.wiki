@@ -54,13 +54,14 @@ The component can be used standalone or paired with a [HurtBox2D](HurtBox2D)/[Hu
 
 ### damaged
 ```gdscript
-damaged(entity: Node, amount: int, applied: int)
+damaged(entity: Node, amount: int, applied: int, multiplier: float)
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;Emitted after damage is applied to [current](#current) health.
 
 * **entity** is the Node in the [entity](#entity) property.
 * **amount** is the amount specified when `damage()` is called.
 * **applied** is the amount [current](#current) was actually reduced by. Only different when `amount` would have made [current](#current) negative.
+* **multiplier** is the value amount is multiplied by to determine how much to apply.
 
 ### died
 ```gdscript
@@ -72,17 +73,18 @@ died(entity: Node)
 
 ### healed
 ```gdscript
-healed(entity: `Node`, amount: `int`, applied: `int`)
+healed(entity: Node, amount: int, applied: int, multiplier: float)
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;Emitted after healing is applied to [current](#current) health.
 
 * **entity** is the Node in the [entity](#entity) property.
 * **amount** is the amount specified when `heal()` is called.
 * **applied** is the amount [current](#current) was actually increased by. Only different when `amount` would have made [current](#current) greater than [max](#max).
+* **multiplier** is the value amount is multiplied by to determine how much to apply.
 
 ### revived
 ```gdscript
-revived(entity: `Node`)
+revived(entity: Node)
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;Emitted after healing is applied to [current](#current) health when entity was previously dead.
 
@@ -90,7 +92,7 @@ revived(entity: `Node`)
 
 ### already dead
 ```gdscript
-already_dead(entity: `Node`)
+already_dead(entity: Node)
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to damage an entity that is already dead.
 
@@ -98,7 +100,7 @@ already_dead(entity: `Node`)
 
 ### already full
 ```gdscript
-already_full(entity: `Node`)
+already_full(entity: Node)
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to heal an entity that is already full.
 
@@ -106,7 +108,7 @@ already_full(entity: `Node`)
 
 ### first hit
 ```gdscript
-first_hit(entity: `Node`)
+first_hit(entity: Node)
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;Emitted when damage was applied to an entity that had full health.
 
@@ -114,7 +116,7 @@ first_hit(entity: `Node`)
 
 ### full
 ```gdscript
-full(entity: `Node`)
+full(entity: Node)
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;Emitted when healing was applied to an entity that now has full health.
 
@@ -122,7 +124,7 @@ full(entity: `Node`)
 
 ### not damageable
 ```gdscript
-not_damageable(entity: `Node`)
+not_damageable(entity: Node)
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to damage to an entity and [damageable](#damageable) is set to `false`.
 
@@ -130,7 +132,7 @@ not_damageable(entity: `Node`)
 
 ### not healable
 ```gdscript
-not_healable(entity: `Node`)
+not_healable(entity: Node)
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to heal an entity and [healable](#healable) is set to `false`. 
 
@@ -138,7 +140,7 @@ not_healable(entity: `Node`)
 
 ### not killable
 ```gdscript
-not_killable(entity: `Node`)
+not_killable(entity: Node)
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to damage an entity that would kill them and [killable](#killable) is set to `false`.
 
@@ -146,7 +148,7 @@ not_killable(entity: `Node`)
 
 ### not revivable
 ```gdscript
-not_revivable(entity: `Node`)
+not_revivable(entity: Node)
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to heal and entity that is dead and [revivable](#revivable) is set to `false`.
 
@@ -212,13 +214,13 @@ not_revivable(entity: `Node`)
 
 ### damage
 ```gdscript
-damage(amount: int) -> void
+damage(amount: int, multiplier: float = 1.0) -> void
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;Decrement [current](#current) if applicable and emit signals that apply.
 
 ### heal
 ```gdscript
-heal(amount: int) -> void
+heal(amount: int, multiplier: float = 1.0) -> void
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;Increment [current](#current) if applicable and emit signals that apply.
 
