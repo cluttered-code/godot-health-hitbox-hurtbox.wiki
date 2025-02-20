@@ -17,11 +17,11 @@ Detects [HurtBox2D](HurtBox2D) components to automatically apply damage or heali
 
 ## Properties
 
-|type                               |name             |default |
-|-----------------------------------|-----------------|--------|
-|[Health.Action](Health#enum-action)|action           |`DAMAGE`|
-|int                                |amount           |`1`     |
-|bool                               |ignore_collisions|`false` |
+|type                               |name                                   |default |
+|-----------------------------------|---------------------------------------|--------|
+|[Health.Action](Health#enum-action)|[action](#action)                      |`DAMAGE`|
+|int                                |[amount](#amount)                      |`1`     |
+|bool                               |[ignore_collisions](#ignore_collisions)|`false` |
 
 
 ## Signals
