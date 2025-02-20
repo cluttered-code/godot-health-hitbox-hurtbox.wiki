@@ -1,4 +1,4 @@
-![inspector](https://raw.githubusercontent.com/cluttered-code/godot-health-hitbox-hurtbox/refs/heads/main/images/hitbox_inspector.png)
+![inspector](https://raw.githubusercontent.com/cluttered-code/godot-health-hitbox-hurtbox/refs/heads/main/images/hit_box_2d_inspector.png)
 
 inherits: <a href="https://docs.godotengine.org/en/latest/classes/class_area2d.html" target="_blank" rel="noopener noreferrer">Area2D</a>
 
