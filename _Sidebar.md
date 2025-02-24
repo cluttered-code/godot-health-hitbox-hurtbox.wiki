@@ -1,5 +1,4 @@
 * [Home](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki)
-* [Tutorials](Tutorials)
 * Components
   * [Health](Health)
   * 2D
