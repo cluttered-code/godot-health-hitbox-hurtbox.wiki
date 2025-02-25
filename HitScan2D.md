@@ -29,7 +29,7 @@ Detects [HurtBox2D](HurtBox2D) components to automatically apply damage or heali
 ```gdscript
 signal hit_box_entered(hit_box: HitBox2D)
 ```
-Emitted when colliding with a [HitBox2d](HitBox2D). Useful for interactions between projectiles.
+Emitted when colliding with a [HitBox2D](HitBox2D). Useful for interactions between projectiles.
 
 * **hit_box** is the other [HitBox2D](HitBox2D) being collided with.
 
