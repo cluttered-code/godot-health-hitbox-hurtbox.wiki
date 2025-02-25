@@ -13,7 +13,8 @@ Multiple HurtBox componentes can be associated with the same [Health](Health) co
 
 [damage_multiplier](#damage_multiplier) and [heal_multiplier](#heal_multiplier) can be used to dampen or exaggerate the amount applied. Classic examples would be a headshot HurtBox with a [damage_multiplier](#damage_multiplier) of `2.0` or a piece of armor with a [damage_multiplier](#damage_multiplier) of `0.8`.
 
-**The `Collison Layer` needs to be set so [HitBox2D](HitBox2D) and [HitScan2D](HitScan2D) can detect this HurtBox. There is not need to set the `Collision Mask`, this component doesn't need to detect collisions with other components and will improve performance.**
+>[!warning]
+> **The `Collison Layer` needs to be set so [HitBox2D](HitBox2D) and [HitScan2D](HitScan2D) can detect this HurtBox. There is not need to set the  `Collision Mask`, this component doesn't need to detect collisions with other components and will improve performance.**
 
 
 ## Tutorials
