@@ -29,7 +29,7 @@ The component can be used standalone or paired with a [HurtBox2D](HurtBox2D)/[Hu
 |----|-------------------------|--------------|
 |int |[current](#current)      |`DEFAULT_MAX` |
 |int |[max](#max)              |`DEFAULT_MAX` |
-|Node|[entity](#entity)        |`get_parent()`|
+|Node|[entity](#entity)        |`owner`       |
 |bool|[damageable](#damageable)|`true`        |
 |bool|[healable](#healable)    |`true`        |
 |bool|[killable](#killable)    |`true`        |
@@ -181,7 +181,7 @@ not_revivable(entity: Node)
 
 ### entity
 ```gdscript
-@export var entity: Node = get_parent()
+@export var entity: Node = owner
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;The `Node` this component is associated with. All signals will pass this entity so listeners will know which entity's health was affected. If this health component isn't a direct child of the entity it is associated with this variable can be set to any desired Node.
 
