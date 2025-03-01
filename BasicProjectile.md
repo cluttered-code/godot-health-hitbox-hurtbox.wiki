@@ -17,4 +17,23 @@ The basic projectile uses constant values and destorys itself after a collision 
 
 ## Script
 
-https://github.com/cluttered-code/godot-health-hitbox-hurtbox/blob/main/tutorials/2d/basic_projectile/basic_projectile.gd#L1-L18
+```gdscript
+class_name BasicProjectile extends Node2D
+
+const SPEED: float = 600.0
+
+@onready var hit_box: HitBox2D = $HitBox2D
+
+
+func _ready() -> void:
+    hit_box.action_applied.connect(_on_action_applied)
+
+
+func _physics_process(delta: float) -> void:
+    position += transform.x * SPEED * delta
+
+
+func _on_action_applied(_hurt_box: HurtBox2D) -> void:
+    hit_box.ignore_collisions = true
+    queue_free()
+```
