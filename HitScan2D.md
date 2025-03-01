@@ -71,3 +71,14 @@ The [Health.Action](Health#enum-action) to perfrom on the affected [Health](Heal
 @export var amount: int = 1
 ```
 The amount of the [Health.Action](Health#enum-action) to perfrom on the affected [Health](Health) component.
+
+
+## Method Descriptions
+
+### fire
+```gdscript
+func fire() -> void
+```
+Performs `get_collider()` to determine if any [HurtBox2D](HurtBox2D) or [HitBox2D](HitBox2D) components are being collied with and will
+send signals and apply `DAMAGE` or `HEAL` to [HurtBox2D](HurtBox2D).
+
