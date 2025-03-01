@@ -56,7 +56,7 @@ The component can be used standalone or paired with a [HurtBox2D](HurtBox2D)/[Hu
 ```gdscript
 damaged(entity: Node, amount: int, applied: int, multiplier: float)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Emitted after damage is applied to [current](#current) health.
+Emitted after damage is applied to [current](#current) health.
 
 * **entity** is the Node in the [entity](#entity) property.
 * **amount** is the amount specified when `damage()` is called.
@@ -67,7 +67,7 @@ damaged(entity: Node, amount: int, applied: int, multiplier: float)
 ```gdscript
 died(entity: Node)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Emitted after damage is applied to [current](#current) health and death has occured.
+Emitted after damage is applied to [current](#current) health and death has occured.
 
 * **entity** is the Node in the [entity](#entity) property.
 
@@ -75,7 +75,7 @@ died(entity: Node)
 ```gdscript
 healed(entity: Node, amount: int, applied: int, multiplier: float)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Emitted after healing is applied to [current](#current) health.
+Emitted after healing is applied to [current](#current) health.
 
 * **entity** is the Node in the [entity](#entity) property.
 * **amount** is the amount specified when `heal()` is called.
@@ -86,7 +86,7 @@ healed(entity: Node, amount: int, applied: int, multiplier: float)
 ```gdscript
 revived(entity: Node)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Emitted after healing is applied to [current](#current) health when entity was previously dead.
+Emitted after healing is applied to [current](#current) health when entity was previously dead.
 
 * **entity** is the Node in the [entity](#entity) property.
 
@@ -94,7 +94,7 @@ revived(entity: Node)
 ```gdscript
 already_dead(entity: Node)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to damage an entity that is already dead.
+Emitted when attempting to damage an entity that is already dead.
 
 * **entity** is the Node in the [entity](#entity) property.
 
@@ -102,7 +102,7 @@ already_dead(entity: Node)
 ```gdscript
 already_full(entity: Node)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to heal an entity that is already full.
+Emitted when attempting to heal an entity that is already full.
 
 * **entity** is the Node in the [entity](#entity) property.
 
@@ -110,7 +110,7 @@ already_full(entity: Node)
 ```gdscript
 first_hit(entity: Node)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Emitted when damage was applied to an entity that had full health.
+Emitted when damage was applied to an entity that had full health.
 
 * **entity** is the Node in the [entity](#entity) property.
 
@@ -118,7 +118,7 @@ first_hit(entity: Node)
 ```gdscript
 full(entity: Node)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Emitted when healing was applied to an entity that now has full health.
+Emitted when healing was applied to an entity that now has full health.
 
 * **entity** is the Node in the [entity](#entity) property.
 
@@ -126,7 +126,7 @@ full(entity: Node)
 ```gdscript
 not_damageable(entity: Node)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to damage to an entity and [damageable](#damageable) is set to `false`.
+Emitted when attempting to damage to an entity and [damageable](#damageable) is set to `false`.
 
 * **entity** is the Node in the [entity](#entity) property.
 
@@ -134,7 +134,7 @@ not_damageable(entity: Node)
 ```gdscript
 not_healable(entity: Node)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to heal an entity and [healable](#healable) is set to `false`. 
+Emitted when attempting to heal an entity and [healable](#healable) is set to `false`. 
 
 * **entity** is the Node in the [entity](#entity) property.
 
@@ -142,7 +142,7 @@ not_healable(entity: Node)
 ```gdscript
 not_killable(entity: Node)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to damage an entity that would kill them and [killable](#killable) is set to `false`.
+Emitted when attempting to damage an entity that would kill them and [killable](#killable) is set to `false`.
 
 * **entity** is the Node in the [entity](#entity) property.
 
@@ -150,7 +150,7 @@ not_killable(entity: Node)
 ```gdscript
 not_revivable(entity: Node)
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Emitted when attempting to heal and entity that is dead and [revivable](#revivable) is set to `false`.
+Emitted when attempting to heal and entity that is dead and [revivable](#revivable) is set to `false`.
 
 * **entity** is the Node in the [entity](#entity) property.
 
@@ -171,43 +171,43 @@ not_revivable(entity: Node)
 ```gdscript
 @export var current: int = DEFAULT_MAX
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;The current amount of health. Value is clamped in setter between [0, [max](#max)]
+The current amount of health. Value is clamped in setter between [0, [max](#max)]
 
 ### max
 ```gdscript
 @export var max: int = MAX_DEFAULT
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;The maximum amount of health. Value cannot be less than 1, setter will update [current](#current) to remain in the bound of a new max.
+The maximum amount of health. Value cannot be less than 1, setter will update [current](#current) to remain in the bound of a new max.
 
 ### entity
 ```gdscript
 @export var entity: Node = owner
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;The `Node` this component is associated with. All signals will pass this entity so listeners will know which entity's health was affected. If this health component isn't a direct child of the entity it is associated with this variable can be set to any desired Node.
+The `Node` this component is associated with. All signals will pass this entity so listeners will know which entity's health was affected. If this health component isn't a direct child of the entity it is associated with this variable can be set to any desired Node.
 
 ### damageable
 ```gdscript
 @export var damageable: bool = true
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Damage can be applied when this is `true`.
+Damage can be applied when this is `true`.
 
 ### healable
 ```gdscript
 @export var healable: bool = true
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Healing can be applied when this is `true`.
+Healing can be applied when this is `true`.
 
 ### killable
 ```gdscript
 @export var killable: bool = true
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;[entity](#entity) can be killed when this is `true`.
+[entity](#entity) can be killed when this is `true`.
 
 ### revivable
 ```gdscript
 @export var revivable: bool = true
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;[entity](#entity) can be revived when this is `true`.
+[entity](#entity) can be revived when this is `true`.
 
 
 ## Method Descriptions
@@ -216,46 +216,46 @@ not_revivable(entity: Node)
 ```gdscript
 damage(amount: int, multiplier: float = 1.0) -> void
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Decrement [current](#current) if applicable and emit signals that apply.
+Decrement [current](#current) if applicable and emit signals that apply.
 
 ### heal
 ```gdscript
 heal(amount: int, multiplier: float = 1.0) -> void
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Increment [current](#current) if applicable and emit signals that apply.
+Increment [current](#current) if applicable and emit signals that apply.
 
 ### percent
 ```gdscript
 percent() -> float
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Returns the calculated percent [current](#current) divided by [max](#max). Perfect for updating progress bars.
+Returns the calculated percent [current](#current) divided by [max](#max). Perfect for updating progress bars.
 
 ### kill
 ```gdscript
 kill() -> void
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Decrement [current](#current) to 0 if and emit signals that apply.
+Decrement [current](#current) to 0 if and emit signals that apply.
 
 ### fill_health
 ```gdscript
 fill_health() -> void
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Increment [current](#current) to [max](#max) and emit signals that apply.
+Increment [current](#current) to [max](#max) and emit signals that apply.
 
 ### is_dead
 ```gdscript
 is_dead() -> bool
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Returns `true` when [current](#current) is 0 and [killable](#killable) is `true`.
+Returns `true` when [current](#current) is 0 and [killable](#killable) is `true`.
 
 ### is_alive
 ```gdscript
 is_alive() -> bool
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Returns `true` when [is_dead()](#is_dead) is `false`.
+Returns `true` when [is_dead()](#is_dead) is `false`.
 
 ### is_full
 ```gdscript
 is_full() -> bool
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Returns `true` when [current](#current) equals [max](#max).
+Returns `true` when [current](#current) equals [max](#max).
