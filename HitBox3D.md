@@ -38,9 +38,17 @@ Emitted when colliding with another `HitBox2d`. Useful for interactions between 
 ```gdscript
 signal hurt_box_entered(hurt_box: HurtBox3D)
 ```
-Emitted when colliding with a [HurtBox3D](HurtBox3D). Will apply `DAMAGE` or `HEAL` to [HurtBox3D](HurtBox3D) before emitting.
+Emitted when colliding with a [HurtBox3D](HurtBox3D). Will apply `DAMAGE` or `HEAL` to [HurtBox3D](HurtBox3D) after emitting.
 
 * **hurt_box** is the [HurtBox3D](HurtBox3D) being collided with.
+
+### action_applied
+```gdscript
+signal action_applied(hurt_box: HurtBox3D)
+```
+Emitted after `DAMAGE` or `HEAL` is applied to [HurtBox3D](HurtBox3D).
+
+* **hurt_box** is the [HurtBox2D](HurtBox2D) the action was applied to.
 
 ### unknown_area_entered
 ```gdscript
