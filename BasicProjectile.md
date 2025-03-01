@@ -20,6 +20,9 @@ The basic projectile uses constant values and destorys itself after a collision 
 
 ## Script
 
+> [!CAUTION]
+> **`hit_box.ignore_collisions = true` should be set when calling `queue_free()` to avoid collisions with other components.**
+
 ```gdscript
 class_name BasicProjectile extends Node2D
 
