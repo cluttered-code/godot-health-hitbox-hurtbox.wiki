@@ -17,4 +17,4 @@ The basic projectile uses constant values and destorys itself after a collision 
 
 ## Script
 
-https://github.com/cluttered-code/godot-health-hitbox-hurtbox/blob/main/tutorials/2d/basic_projectile/basic_projectile.gd
+https://github.com/cluttered-code/godot-health-hitbox-hurtbox/blob/main/tutorials/2d/basic_projectile/basic_projectile.gd#L1-L18
