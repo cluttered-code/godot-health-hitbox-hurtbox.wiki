@@ -12,7 +12,7 @@ Detects [HurtBox3D](HurtBox3D) components to automatically apply damage or heali
 [hurt_box_entered](#hurt_box_entered) and [hit_box_entered](#hit_box_entered) signals are provided to enable the User to create more complex interactions.
 
 > [!CAUTION]
-> **`hit_box.ignore_collisions = true` should be set when calling `queue_free()` to avoid collisions with other components.**
+> **`ignore_collisions = true` should be set when calling `queue_free()` to avoid collisions with other components.**
 
 >[!warning]
 > **The `Collison Mask` needs to be set so [HurtBox3D](HurtBox3D) and [HitBox3D](HitBox3D) collisions can be detect.
