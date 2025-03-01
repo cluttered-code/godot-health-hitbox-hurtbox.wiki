@@ -86,6 +86,5 @@ The amount of the [Health.Action](Health#enum-action) to perfrom on the affected
 ```gdscript
 func fire() -> void
 ```
-Performs `get_collider()` to determine if any [HurtBox2D](HurtBox2D) or [HitBox2D](HitBox2D) components are being collied with and will
-send signals and apply `DAMAGE` or `HEAL` to [HurtBox2D](HurtBox2D).
+Performs `get_collider()` to determine if any [HurtBox2D](HurtBox2D) or [HitBox2D](HitBox2D) components are being collied with. Appropriate signals will be sent and `DAMAGE` or `HEAL` applied to [HurtBox2D](HurtBox2D).
 
