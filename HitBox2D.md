@@ -11,7 +11,10 @@ Detects [HurtBox2D](HurtBox2D) components to automatically apply damage or heali
 
 [hurt_box_entered](#hurt_box_entered) and [hit_box_entered](#hit_box_entered) signals are provided to enable the User to create more complex interactions.
 
->[!warning]
+> [!CAUTION]
+> **`ignore_collisions = true` should be set when calling `queue_free()` to avoid collisions with other components.**
+
+> [!warning]
 > **The `Collison Mask` needs to be set so [HurtBox2D](HurtBox2D) and [HitBox2D](HitBox2D) collisions can be detect.
 > `Collision Layer` is optional. It needs to be set to enable collision detection by [HitScan2D](HitScan2D) and other [HitBox2D](HitBox2D) components.**
 
