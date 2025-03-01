@@ -1,2 +1,2 @@
 ## 2D
-* [Basic Projectile](Basic Projectile) - The simplest [HitBox2D](HitBox2D) example
+* [Basic Projectile](BasicProjectile) - The simplest [HitBox2D](HitBox2D) example
