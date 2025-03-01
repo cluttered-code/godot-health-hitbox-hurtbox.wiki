@@ -7,9 +7,16 @@ Detects [HurtBox2D](HurtBox2D) components to automatically apply damage or heali
 
 ## Description
 
-Detects [HurtBox2D](HurtBox2D) components to automatically apply damage or healing. Can also detect collisions with other [HitBox2D](HitBox2D) components.
+Detects [HurtBox2D](HurtBox2D) components to automatically apply damage or healing. Can also detect collisions with [HitBox2D](HitBox2D) components.
 
-[hurt_box_entered](#hurt_box_entered) and [hit_box_entered](#hit_box_entered) signals are provided to enable the User to create more complex interactions.
+[hurt_box_entered](#hurt_box_entered), [hit_box_entered](#hit_box_entered), and [action_applied](action_applied) signals are provided to enable complex interactions.
+
+>[!warning]
+> **The `Collison Mask` needs to be set so [HurtBox2D](HurtBox2D) and [HitBox2D](HitBox2D) collisions can be detect.**
+
+>[!warning]
+> **Collisions with [HitBox2D](HitBox2D) are asymmetric, they can only be detected from `HitScan2D`. Interactions will have to be
+> initiated from this component.**
 
 
 ## Tutorials
