@@ -40,7 +40,7 @@ func _on_action_applied(_hurt_box: HurtBox2D) -> void:
     queue_free()
 ```
 
-### Instantiate
+## Instantiate
 
 Use a `Mark2D` to spawn the projectile and set transform to `global_transform`.
 
