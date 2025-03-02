@@ -42,11 +42,11 @@ func _on_action_applied(_hurt_box: HurtBox2D) -> void:
 
 ## Instantiate
 
-Use a `Mark2D` to spawn the projectile and set transform to `global_transform`.
+Outside of the projectile use a `Mark2D` to spawn the projectile and set transform to `global_transform`.
 
 ```gdscript
 func shoot():
 	var projectile := basic_projectile_scene.instantiate()
 	owner.add_child(projectile)
-	projectile.transform = $Mark2D.global_transform
+	projectile.transform = $Marker2D.global_transform
 ```
