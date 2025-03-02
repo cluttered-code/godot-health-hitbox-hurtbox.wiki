@@ -28,16 +28,16 @@ const SPEED: float = 600.0
 
 
 func _ready() -> void:
-    hit_box.action_applied.connect(_on_action_applied)
+	hit_box.action_applied.connect(_on_action_applied)
 
 
 func _physics_process(delta: float) -> void:
-    position += transform.x * SPEED * delta
+	position += transform.x * SPEED * delta
 
 
 func _on_action_applied(_hurt_box: HurtBox2D) -> void:
-    hit_box.ignore_collisions = true
-    queue_free()
+	hit_box.ignore_collisions = true
+	queue_free()
 ```
 
 ## Instantiate
@@ -46,7 +46,7 @@ Use a `Mark2D` to spawn the projectile and set transform to `global_transform`.
 
 ```gdscript
 func shoot():
-    var projectile := BasicProjectile.instantiate()
-    owner.add_child(projectile)
-    projectile.transform = $Mark2D.global_transform
+	var projectile := basic_projectile_scene.instantiate()
+	owner.add_child(projectile)
+	projectile.transform = $Mark2D.global_transform
 ```
