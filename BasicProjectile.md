@@ -14,10 +14,6 @@ The basic projectile uses constant values and destorys itself after a collision 
   * [HitBox2D](HitBox2D)
     * [CollisionShape2D](https://docs.godotengine.org/en/stable/classes/class_collisionshape2d.html)
 
-### HitBox2D
-
-
-
 ## Script
 
 > [!CAUTION]
@@ -42,4 +38,15 @@ func _physics_process(delta: float) -> void:
 func _on_action_applied(_hurt_box: HurtBox2D) -> void:
     hit_box.ignore_collisions = true
     queue_free()
+```
+
+### Instantiate
+
+Use a `Mark2D` to spawn the projectile and set transform to `global_transform`.
+
+```gdscript
+func shoot():
+    var projectile := BasicProjectile.instantiate()
+    owner.add_child(projectile)
+    projectile.transform = $Mark2D.global_transform
 ```
