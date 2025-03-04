@@ -7,7 +7,7 @@ The basic projectile uses constant values and destorys itself after a collision 
 ![Basic Projectile Scene](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/blob/main/tutorials/2d/basic_projectile/images/scene.png)
 
 > [!IMPORTANT]
-> all sprites from projectiles to characters should point to the `right` by default for transforms to work properly.
+> all sprites from projectiles to characters should point in the same direction for transforms to work properly, I always default to the `right`.
 
 * [Node2D](https://docs.godotengine.org/en/stable/classes/class_node2d.html)
   * [Sprite2D](https://docs.godotengine.org/en/stable/classes/class_sprite2d.html)
