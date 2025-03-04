@@ -9,7 +9,7 @@ Basic projectile uses constant values and destorys itself after a collision with
 > Contains a [HitBox2D](HitBox2D) to detect collisions with [HurtBox2D](HurtBox2D) components.
 
 > [!WARNING]
-> All sprites from projectiles to characters should point in the same direction for transforms to work properly, I always default to the `right`.
+> In general, all sprites from projectiles to characters should point in the same direction for transforms to work properly, these tutorials default to the `right`.
 
 ![Basic Projectile Scene](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/blob/main/tutorials/2d/basic_projectile/images/scene.png)
 
