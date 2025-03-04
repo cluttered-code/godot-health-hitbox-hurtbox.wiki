@@ -4,6 +4,8 @@ The basic projectile uses constant values and destorys itself after a collision 
 
 ## Scene
 
+[basic_projectile.tscn](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/blob/main/tutorials/2d/basic_projectile/basic_projectile.tscn)
+
 ![Basic Projectile Scene](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/blob/main/tutorials/2d/basic_projectile/images/scene.png)
 
 > [!IMPORTANT]
@@ -15,6 +17,7 @@ The basic projectile uses constant values and destorys itself after a collision 
     * [CollisionShape2D](https://docs.godotengine.org/en/stable/classes/class_collisionshape2d.html)
 
 ## Script
+[basic_projectile.gd](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/blob/main/tutorials/2d/basic_projectile/basic_projectile.gd)
 
 > [!CAUTION]
 > **`hit_box.ignore_collisions = true` should be set when calling `queue_free()` to avoid collisions with other components.**
