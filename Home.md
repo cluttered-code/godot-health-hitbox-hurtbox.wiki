@@ -6,6 +6,11 @@
 
 [Tutorials](Tutorials)
 
+## Resources
+ * [Action](Action)
+ * [Modifier](Modifier)
+ * [ActionModifier](ActionModifier)
+
 ## Components
 ### Node
   * [Health](https://github.com/cluttered-code/godot-health-hitbox-hurtbox/wiki/Health)
@@ -17,8 +22,3 @@
   * [HitBox3D](HitBox3D)
   * [HitScan3D](HitScan3D)
   * [HurtBox3D](HurtBox3D)
-
-## Resources
- * [Action](Action)
- * [Modifier](Modifier)
- * [ActionModifier](ActionModifier)
