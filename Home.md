@@ -8,6 +8,7 @@
 
 ## Resources
  * [Action](Action)
+ * [ActionType](ActionType)
  * [Modifier](Modifier)
  * [ActionModifier](ActionModifier)
 
