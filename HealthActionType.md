@@ -15,7 +15,7 @@ These types are used to apply different [HealthModifer](HealthModifier) affects 
 > heal type examples: POTION, MED_KIT, INJECTION, FOOD...
 
 > [!IMPORTANT]
-> It is recommended to move this and it's guid file out of the 'addon' folder when adding more custom types
+> When adding custom types it is recommended to move this and it's guid file out of the 'addon' folder
 > so this file isn't replaced when updating the plugin.
 
 ## Enumerations
