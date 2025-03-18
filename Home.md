@@ -17,3 +17,8 @@
   * [HitBox3D](HitBox3D)
   * [HitScan3D](HitScan3D)
   * [HurtBox3D](HurtBox3D)
+
+## Resources
+ * [Action](Action)
+ * [Modifier](Modifier)
+ * [ActionModifier](ActionModifier)
