@@ -9,9 +9,9 @@ flowchart LR
   HurtBox
   Health
 
-  HitBox -- detect collision and send **amount** --> HurtBox
-  HitScan -- detect collision and send **amount** --> HurtBox
-  HurtBox -- send **amount** and **multiplier** --> Health
+  HitBox -- detect collision and send **Actions** --> HurtBox
+  HitScan -- detect collision and send **Actions** --> HurtBox
+  HurtBox -- send **Actions** and **Modifiers** --> Health
 ```
 
 
