@@ -9,7 +9,9 @@ These types are used to apply different [HealthModifer](HealthModifier) affects 
 > [!TIP]
 > Developers can add health action types here to enable more modifiers.
 > Adding more types is only useful if you want to enable separate [HealthModifier](HealthModifier) affects for each type.
+>
 > damage type examples: BLUDGEON, PIERCE, POISON, FIRE, LIGHTNING...
+>
 > heal type examples: POTION, MED_KIT, INJECTION, FOOD...
 
 > [!IMPORTANT]
