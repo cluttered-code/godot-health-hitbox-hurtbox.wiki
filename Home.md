@@ -7,10 +7,10 @@
 [Tutorials](Tutorials)
 
 ## Resources
- * [Action](Action)
- * [ActionType](ActionType)
- * [Modifier](Modifier)
- * [ActionModifier](ActionModifier)
+ * [HealthAction](HealthAction)
+ * [HealthActionType](HealthActionType)
+ * [HealthModifier](HealthModifier)
+ * [HealthActionModifier](HealthActionModifier)
 
 ## Components
 ### Node
